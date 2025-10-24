@@ -1,0 +1,154 @@
+/* Base body styles */
+body {
+  background: #ffffff;
+  color: #000;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+/* Dark mode body */
+body.dark {
+  background: #1e1e1e;
+  color: #fff;
+}
+
+/* Navbar base styles */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  padding: 15px 40px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+/* Dark mode navbar */
+body.dark .navbar {
+  background: rgba(30, 41, 59, 0.95);
+  color: #fff;
+}
+
+.navbar-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+  color: inherit;
+}
+
+.logo a {
+  text-decoration: none;
+  color: inherit;
+  transition: color 0.3s ease;
+}
+
+.logo a:hover {
+  color: #f76c6c;
+}
+
+/* Dark mode logo */
+body.dark .logo a {
+  color: #60a5fa;
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li {
+  margin: 0;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: inherit;
+  font-size: 18px;
+  transition: color 0.3s ease;
+}
+
+.nav-links li a:hover {
+  color: #f76c6c;
+}
+
+.nav-links li a.active {
+  color: #f76c6c;
+  font-weight: bold;
+}
+
+/* Dark mode links */
+body.dark .nav-links li a {
+  color: #d1d5db;
+}
+
+body.dark .nav-links li a:hover {
+  color: #60a5fa;
+}
+
+body.dark .nav-links li a.active {
+  color: #60a5fa;
+}
+
+.btn-primary {
+  background: #f76c6c;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  background: #e74c3c;
+}
+
+/* Theme toggle button */
+.theme-toggle-btn {
+  background: rgba(255, 255, 255, 0.1);
+  border: none;
+  cursor: pointer;
+  color: inherit;
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  border-radius: 8px;
+}
+
+.theme-toggle-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transform: scale(1.1);
+}
+
+.theme-toggle-btn svg {
+  width: 24px;
+  height: 24px;
+  stroke: #fff;
+}
+
+/* Dark mode theme button */
+body.dark .theme-toggle-btn {
+  background: rgba(96, 165, 250, 0.2);
+}
+
+body.dark .theme-toggle-btn:hover {
+  background: rgba(96, 165, 250, 0.3);
+}
+
+body.dark .theme-toggle-btn svg {
+  stroke: #fbbf24;
+}
